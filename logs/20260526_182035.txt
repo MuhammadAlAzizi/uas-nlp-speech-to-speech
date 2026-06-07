@@ -1,0 +1,11 @@
+=== TRANSCRIPT ===
+Translate ke English: aku mau pergi ke Makkah minggu depan
+
+=== NORMALIZED ===
+translate ke english: saya mau pergi ke makkah minggu depan
+
+=== TAGGED ===
+Translate(EN) ke(ID) English:(ID) aku(ID) mau(ID) pergi(ID) ke(ID) Makkah(ID) minggu(ID) depan(ID)
+
+=== RESPONSE ===
+I want to go to Makkah next week.

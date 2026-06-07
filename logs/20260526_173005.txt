@@ -1,0 +1,11 @@
+=== TRANSCRIPT ===
+Apa perbedaan umrah dan haji secara detail dalam Islam
+
+=== NORMALIZED ===
+apa perbedaan umrah dan haji secara detail dalam islam
+
+=== TAGGED ===
+Apa(ID) perbedaan(ID) umrah(ID) dan(ID) haji(ID) secara(ID) detail(ID) dalam(ID) Islam(ID)
+
+=== RESPONSE ===
+Umrah dapat dilakukan kapan saja, sedangkan haji dilakukan pada bulan Dzulhijjah.

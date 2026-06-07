@@ -1,0 +1,11 @@
+=== TRANSCRIPT ===
+Aku butuh travel umrah simple tapi include Madinah visit
+
+=== NORMALIZED ===
+Aku butuh perjalanan umrah simple tapi include Madinah visit
+
+=== TAGGED ===
+Aku(ID/AR) butuh(ID/AR) travel(EN) umrah(ID/AR) simple(EN) tapi(ID/AR) include(EN) Madinah(ID/AR) visit(ID/AR)
+
+=== RESPONSE ===
+Umrah dapat dilakukan kapan saja, sedangkan haji hanya pada bulan Dzulhijjah.

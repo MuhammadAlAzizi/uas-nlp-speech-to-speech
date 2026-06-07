@@ -1,0 +1,11 @@
+=== TRANSCRIPT ===
+Menurut kamu belajar bahasa Arab itu susah gak untuk pemula
+
+=== NORMALIZED ===
+menurut kamu belajar bahasa arab itu susah tidak untuk pemula
+
+=== TAGGED ===
+Menurut(ID) kamu(ID) belajar(ID) bahasa(ID) Arab(ID) itu(ID) susah(ID) gak(ID) untuk(ID) pemula(ID)
+
+=== RESPONSE ===
+Belajar bahasa Arab memang cukup menantang untuk pemula, tetapi masih bisa dipelajari secara bertahap.

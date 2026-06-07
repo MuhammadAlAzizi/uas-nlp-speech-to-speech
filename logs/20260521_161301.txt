@@ -1,0 +1,11 @@
+=== TRANSCRIPT ===
+Aku mau book flight ke Jeddah minggu depan, bisa bantu schedule?
+
+=== NORMALIZED ===
+Aku mau pesan penerbangan ke Jeddah minggu depan, bisa bantu jadwal?
+
+=== TAGGED ===
+Aku(ID/AR) mau(ID/AR) book(EN) flight(EN) ke(ID/AR) Jeddah(ID/AR) minggu(ID/AR) depan,(ID/AR) bisa(ID/AR) bantu(ID/AR) schedule?(EN)
+
+=== RESPONSE ===
+Baik, saya akan membantu mencarikan jadwal penerbangan ke Jeddah.

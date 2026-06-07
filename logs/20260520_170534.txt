@@ -1,0 +1,11 @@
+=== TRANSCRIPT ===
+Dummy transcription result
+
+=== NORMALIZED ===
+Dummy transcription result
+
+=== TAGGED ===
+Dummy(ID/AR) transcription(ID/AR) result(ID/AR)
+
+=== RESPONSE ===
+Terima kasih, saya sudah menerima permintaan Anda.

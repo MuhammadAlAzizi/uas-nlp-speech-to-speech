@@ -1,0 +1,11 @@
+=== TRANSCRIPT ===
+Jelaskan step by step cara booking flight ke Jeddah secara online
+
+=== NORMALIZED ===
+jelaskan step by step cara bookinging penerbangan ke jeddah secara online
+
+=== TAGGED ===
+Jelaskan(ID) step(ID) by(ID) step(ID) cara(ID) booking(EN) flight(EN) ke(ID) Jeddah(ID) secara(ID) online(ID)
+
+=== RESPONSE ===
+Pertama buka website maskapai, pilih tujuan Jeddah, isi data penumpang, lalu lakukan pembayaran.

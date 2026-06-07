@@ -1,0 +1,11 @@
+=== TRANSCRIPT ===
+Uridu arrange transport min Jeddah ila Madinah ghadan
+
+=== NORMALIZED ===
+uridu arrange transport min jeddah ila madinah ghadan
+
+=== TAGGED ===
+Uridu(AR) arrange(ID) transport(EN) min(ID) Jeddah(ID) ila(AR) Madinah(ID) ghadan(AR)
+
+=== RESPONSE ===
+Saya bisa membantu transportasi dari Jeddah ke Madinah.

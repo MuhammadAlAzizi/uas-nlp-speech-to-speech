@@ -1,0 +1,11 @@
+=== TRANSCRIPT ===
+Aku butuh travel umrah simple tapi include Madinah visit
+
+=== NORMALIZED ===
+saya butuh travel umrah simple tapi include madinah visit
+
+=== TAGGED ===
+Aku(ID) butuh(ID) travel(ID) umrah(ID) simple(ID) tapi(ID) include(ID) Madinah(ID) visit(ID)
+
+=== RESPONSE ===
+Saya bisa membantu memilih paket travel umrah yang sederhana dan sudah termasuk kunjungan ke Madinah.

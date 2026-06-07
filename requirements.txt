@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+gradio
+requests
+python-dotenv
+jiwer
+pandas
+openpyxl
+langdetect
+gtts

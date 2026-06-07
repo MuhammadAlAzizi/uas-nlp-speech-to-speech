@@ -1,0 +1,11 @@
+=== TRANSCRIPT ===
+Can you help aku arrange transport dari Jeddah ke Madinah tomorrow
+
+=== NORMALIZED ===
+Can you help aku arrange transportasi dari Jeddah ke Madinah tomorrow
+
+=== TAGGED ===
+Can(ID/AR) you(ID/AR) help(ID/AR) aku(ID/AR) arrange(ID/AR) transport(EN) dari(ID/AR) Jeddah(ID/AR) ke(ID/AR) Madinah(ID/AR) tomorrow(EN)
+
+=== RESPONSE ===
+Saya bisa membantu mengatur transportasi dari Jeddah ke Madinah.

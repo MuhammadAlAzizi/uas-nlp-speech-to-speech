@@ -1,0 +1,11 @@
+=== TRANSCRIPT ===
+Ya akhi, uridu book flight ila Jeddah al-usbu al-qadim
+
+=== NORMALIZED ===
+ya akhi, uridu booking penerbangan ila jeddah al-usbu al-qadim
+
+=== TAGGED ===
+Ya(ID) akhi,(AR) uridu(AR) book(ID) flight(EN) ila(AR) Jeddah(ID) al-usbu(ID) al-qadim(ID)
+
+=== RESPONSE ===
+Baik, saya akan membantu mencarikan jadwal penerbangan terbaik menuju Jeddah minggu depan.

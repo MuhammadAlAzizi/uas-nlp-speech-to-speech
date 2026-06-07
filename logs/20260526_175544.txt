@@ -1,0 +1,11 @@
+=== TRANSCRIPT ===
+Explain step by step cara apply visa Saudi dengan benar
+
+=== NORMALIZED ===
+explain step by step cara apply visa saudi dengan benar
+
+=== TAGGED ===
+Explain(ID) step(ID) by(ID) step(ID) cara(ID) apply(ID) visa(ID) Saudi(ID) dengan(ID) benar(ID)
+
+=== RESPONSE ===
+I want to go to Makkah next week.
